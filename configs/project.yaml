@@ -1,0 +1,10 @@
+project:
+  name: ml-end-to-end-project
+  random_seed: 42
+
+paths:
+  raw_data: data/raw
+  interim_data: data/interim
+  processed_data: data/processed
+  models: models
+  reports: reports
